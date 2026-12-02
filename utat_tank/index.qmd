@@ -2,6 +2,10 @@
 University of Toronto Rocketry Design Team
 :::
 
+::: {.project-tools}
+[Tools:]{.tools-label} [Onshape]{.tool-tag} [ANSYS (FEA)]{.tool-tag} [Hand Calculations]{.tool-tag} [Destructive Testing]{.tool-tag} [Excel]{.tool-tag} [Engineering Drawings]{.tool-tag}
+:::
+
 ::: {.panel-tabset}
 
 ### INTRODUCTION

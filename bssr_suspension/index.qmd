@@ -1,10 +1,43 @@
 ```{=html}
 <style>
 .project-subtitle {
-  color: #6b7280;
+  color: #000000;
   font-size: 1.05rem;
   margin-top: 0.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.project-tools {
   margin-bottom: 1.5rem;
+}
+
+.project-tools p {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+  margin: 0;
+}
+
+.tools-label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #4b5563;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-right: 0.15rem;
+}
+
+.tool-tag {
+  display: inline-block;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: #374151;
+  background-color: #f3f4f6;
+  border: 1px solid #e5e7eb;
+  border-radius: 9999px;
+  padding: 0.15rem 0.65rem;
+  line-height: 1.4;
 }
 
 .two-col-side {
@@ -71,6 +104,10 @@
 Blue Sky Solar Racing Design Team
 :::
 
+::: {.project-tools}
+[Tools:]{.tools-label} [CATIA]{.tool-tag} [ANSYS (FEA)]{.tool-tag} [Python]{.tool-tag} [Hand Calculations]{.tool-tag} [Engineering Drawings]{.tool-tag} [GD&T]{.tool-tag}
+:::
+
 ::: {.panel-tabset}
 
 ### INTRODUCTION
@@ -85,6 +122,7 @@ Blue Sky Solar Racing Design Team
 - Solar car could not complete the Figure-8 turning test as prescribed by American Solar Challenge regulations and experienced wheel lift, indicating excessive lateral load transfer
 - Evaluated solutions such as increasing track width, adding anti-roll bars, and increasing wheel vertical travel limits based on load transfer theory, reliability, cost, and time constraints
 - Identified 60 mm track width increase as most effective solution based on moment balance hand calculations
+- Designed new upper control arm, produced engineering drawings, and led all structural FEA
 :::
 
 :::
@@ -98,7 +136,7 @@ Blue Sky Solar Racing Design Team
 
 - Designed new upper control arm (UCA) by translating existing wireframe points outwards 30 mm while maintaining existing clevises for mounting to the chassis
 - Led all structural simulations for both the new UCA and lower control arm (LCA)
-- Identified errors with force calculator by identifying abnormally high force magnitudes and deriving free body diagrams
+- Identified errors with Python force calculator by identifying abnormally high force magnitudes and deriving free body diagrams
 - Analyzed welded steel control arms and transitioned design to machined aluminum due to low predicted safety factors and insufficient time to improve confidence in weld simulation accuracy
 :::
 

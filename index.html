@@ -75,8 +75,36 @@ main#quarto-document-content > .panel-tabset > ul.nav-tabs {
   top: 0;
   z-index: 1020;
   background-color: #ffffff;
-  padding-top: 0.5rem;
+  padding: 0.5rem 0 0.6rem;
+  gap: 0.45rem;
+  border-bottom: 1px solid #e5e7eb;
   box-shadow: 0 4px 6px -4px rgba(0, 0, 0, 0.08);
+}
+
+main#quarto-document-content > .panel-tabset > ul.nav-tabs > li > a.nav-link {
+  color: #374151;
+  background-color: #f3f4f6;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  padding: 0.45rem 0.9rem;
+  margin-bottom: 0;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+main#quarto-document-content > .panel-tabset > ul.nav-tabs > li > a.nav-link:hover {
+  background-color: #e5e7eb;
+  border-color: #9ca3af;
+  color: #111827;
+}
+
+main#quarto-document-content > .panel-tabset > ul.nav-tabs > li > a.nav-link.active,
+main#quarto-document-content > .panel-tabset > ul.nav-tabs > li > a.nav-link.active:hover {
+  background-color: #2563eb;
+  border-color: #2563eb;
+  color: #ffffff;
+  font-weight: 600;
 }
 
 main#quarto-document-content > .panel-tabset > .tab-content .panel-tabset > ul.nav-tabs {
@@ -84,8 +112,37 @@ main#quarto-document-content > .panel-tabset > .tab-content .panel-tabset > ul.n
   top: var(--outer-tabs-height, 49px);
   z-index: 1010;
   background-color: #ffffff;
-  padding-top: 0.5rem;
+  padding: 0.45rem 0 0.55rem;
+  gap: 0.4rem;
+  border-bottom: 1px solid #e5e7eb;
   box-shadow: 0 4px 6px -4px rgba(0, 0, 0, 0.08);
+}
+
+main#quarto-document-content > .panel-tabset > .tab-content .panel-tabset > ul.nav-tabs > li > a.nav-link {
+  color: #374151;
+  background-color: #f3f4f6;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  padding: 0.35rem 0.8rem;
+  margin-bottom: 0;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+main#quarto-document-content > .panel-tabset > .tab-content .panel-tabset > ul.nav-tabs > li > a.nav-link:hover {
+  background-color: #e5e7eb;
+  border-color: #9ca3af;
+  color: #111827;
+}
+
+main#quarto-document-content > .panel-tabset > .tab-content .panel-tabset > ul.nav-tabs > li > a.nav-link.active,
+main#quarto-document-content > .panel-tabset > .tab-content .panel-tabset > ul.nav-tabs > li > a.nav-link.active:hover {
+  background-color: #eff6ff;
+  border-color: #2563eb;
+  color: #2563eb;
+  font-weight: 600;
 }
 </style>
 
@@ -256,10 +313,43 @@ document.addEventListener("DOMContentLoaded", function () {
 <div id="tabset-5-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-5-2-tab">
 <style>
 .project-subtitle {
-  color: #6b7280;
+  color: #000000;
   font-size: 1.05rem;
   margin-top: 0.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.project-tools {
   margin-bottom: 1.5rem;
+}
+
+.project-tools p {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+  margin: 0;
+}
+
+.tools-label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #4b5563;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-right: 0.15rem;
+}
+
+.tool-tag {
+  display: inline-block;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: #374151;
+  background-color: #f3f4f6;
+  border: 1px solid #e5e7eb;
+  border-radius: 9999px;
+  padding: 0.15rem 0.65rem;
+  line-height: 1.4;
 }
 
 .two-col-side {
@@ -323,6 +413,9 @@ document.addEventListener("DOMContentLoaded", function () {
 <div class="project-subtitle">
 <p>Blue Sky Solar Racing Design Team</p>
 </div>
+<div class="project-tools">
+<p><span class="tools-label">Tools:</span> <span class="tool-tag">CATIA</span> <span class="tool-tag">ANSYS (FEA)</span> <span class="tool-tag">Python</span> <span class="tool-tag">Hand Calculations</span> <span class="tool-tag">Engineering Drawings</span> <span class="tool-tag">GD&amp;T</span></p>
+</div>
 <div class="tabset-margin-container"></div><div class="panel-tabset">
 <ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-1-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-1" role="tab" aria-controls="tabset-1-1" aria-selected="true" href="">INTRODUCTION</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-2" role="tab" aria-controls="tabset-1-2" aria-selected="false" href="">PROCESS</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-3-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-3" role="tab" aria-controls="tabset-1-3" aria-selected="false" href="">RESULTS &amp; TAKEAWAYS</a></li></ul>
 <div class="tab-content">
@@ -336,6 +429,7 @@ document.addEventListener("DOMContentLoaded", function () {
 <li>Solar car could not complete the Figure-8 turning test as prescribed by American Solar Challenge regulations and experienced wheel lift, indicating excessive lateral load transfer</li>
 <li>Evaluated solutions such as increasing track width, adding anti-roll bars, and increasing wheel vertical travel limits based on load transfer theory, reliability, cost, and time constraints</li>
 <li>Identified 60 mm track width increase as most effective solution based on moment balance hand calculations</li>
+<li>Designed new upper control arm, produced engineering drawings, and led all structural FEA</li>
 </ul>
 </div>
 </div>
@@ -347,7 +441,7 @@ document.addEventListener("DOMContentLoaded", function () {
 <ul>
 <li>Designed new upper control arm (UCA) by translating existing wireframe points outwards 30 mm while maintaining existing clevises for mounting to the chassis</li>
 <li>Led all structural simulations for both the new UCA and lower control arm (LCA)</li>
-<li>Identified errors with force calculator by identifying abnormally high force magnitudes and deriving free body diagrams</li>
+<li>Identified errors with Python force calculator by identifying abnormally high force magnitudes and deriving free body diagrams</li>
 <li>Analyzed welded steel control arms and transitioned design to machined aluminum due to low predicted safety factors and insufficient time to improve confidence in weld simulation accuracy</li>
 </ul>
 </div>
@@ -425,6 +519,9 @@ document.addEventListener("DOMContentLoaded", function () {
 <div id="tabset-5-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-5-3-tab">
 <div class="project-subtitle">
 <p>Blue Sky Solar Racing Design Team</p>
+</div>
+<div class="project-tools">
+<p><span class="tools-label">Tools:</span> <span class="tool-tag">CATIA</span> <span class="tool-tag">ANSYS (FEA)</span></p>
 </div>
 <div class="tabset-margin-container"></div><div class="panel-tabset">
 <ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-2-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-2-1" role="tab" aria-controls="tabset-2-1" aria-selected="true" href="">INTRODUCTION</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-2-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-2-2" role="tab" aria-controls="tabset-2-2" aria-selected="false" href="">PROCESS</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-2-3-tab" data-bs-toggle="tab" data-bs-target="#tabset-2-3" role="tab" aria-controls="tabset-2-3" aria-selected="false" href="">RESULTS &amp; TAKEAWAYS</a></li></ul>
@@ -523,6 +620,9 @@ document.addEventListener("DOMContentLoaded", function () {
 <div class="project-subtitle">
 <p>University of Toronto Rocketry Design Team</p>
 </div>
+<div class="project-tools">
+<p><span class="tools-label">Tools:</span> <span class="tool-tag">Onshape</span> <span class="tool-tag">ANSYS (FEA)</span> <span class="tool-tag">Hand Calculations</span> <span class="tool-tag">Destructive Testing</span> <span class="tool-tag">Excel</span> <span class="tool-tag">Engineering Drawings</span></p>
+</div>
 <div class="tabset-margin-container"></div><div class="panel-tabset">
 <ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-3-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-3-1" role="tab" aria-controls="tabset-3-1" aria-selected="true" href="">INTRODUCTION</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-3-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-3-2" role="tab" aria-controls="tabset-3-2" aria-selected="false" href="">PROCESS</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-3-3-tab" data-bs-toggle="tab" data-bs-target="#tabset-3-3" role="tab" aria-controls="tabset-3-3" aria-selected="false" href="">RESULTS</a></li></ul>
 <div class="tab-content">
@@ -618,6 +718,9 @@ document.addEventListener("DOMContentLoaded", function () {
 <div id="tabset-5-5" class="tab-pane" role="tabpanel" aria-labelledby="tabset-5-5-tab">
 <div class="project-subtitle">
 <p>Multifunctional Composites Manufacturing Laboratory</p>
+</div>
+<div class="project-tools">
+<p><span class="tools-label">Tools:</span> <span class="tool-tag">Python</span> <span class="tool-tag">Scikit-learn</span> <span class="tool-tag">NumPy</span> <span class="tool-tag">OpenCV</span> <span class="tool-tag">Matplotlib</span></p>
 </div>
 <div class="tabset-margin-container"></div><div class="panel-tabset">
 <ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-4-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-4-1" role="tab" aria-controls="tabset-4-1" aria-selected="true" href="">INTRODUCTION</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-4-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-4-2" role="tab" aria-controls="tabset-4-2" aria-selected="false" href="">PROCESS</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-4-3-tab" data-bs-toggle="tab" data-bs-target="#tabset-4-3" role="tab" aria-controls="tabset-4-3" aria-selected="false" href="">RESULTS</a></li></ul>

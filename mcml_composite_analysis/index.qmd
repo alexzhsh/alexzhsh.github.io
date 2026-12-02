@@ -2,6 +2,10 @@
 Multifunctional Composites Manufacturing Laboratory
 :::
 
+::: {.project-tools}
+[Tools:]{.tools-label} [Python]{.tool-tag} [Scikit-learn]{.tool-tag} [NumPy]{.tool-tag} [OpenCV]{.tool-tag} [Matplotlib]{.tool-tag}
+:::
+
 ::: {.panel-tabset}
 
 ### INTRODUCTION

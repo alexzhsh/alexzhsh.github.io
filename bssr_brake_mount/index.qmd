@@ -2,6 +2,10 @@
 Blue Sky Solar Racing Design Team
 :::
 
+::: {.project-tools}
+[Tools:]{.tools-label} [CATIA]{.tool-tag} [ANSYS (FEA)]{.tool-tag}
+:::
+
 ::: {.panel-tabset}
 
 ### INTRODUCTION
