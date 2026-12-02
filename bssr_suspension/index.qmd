@@ -137,16 +137,13 @@ Blue Sky Solar Racing Design Team
 - Designed new upper control arm (UCA) by translating existing wireframe points outwards 30 mm while maintaining existing clevises for mounting to the chassis
 - Led all structural simulations for both the new UCA and lower control arm (LCA)
 - Identified errors with Python force calculator by identifying abnormally high force magnitudes and deriving free body diagrams
-- Analyzed welded steel control arms and transitioned design to machined aluminum due to low predicted safety factors and insufficient time to improve confidence in weld simulation accuracy
 :::
 
 ::: {.step-card}
 ![](bssr_suspension/images/03_machined_uca.png)
 
+- Analyzed welded steel control arms and transitioned design to machined aluminum due to low predicted safety factors and insufficient time to improve confidence in weld simulation accuracy
 - Designed aluminum 7075-T6 UCA in CATIA, performed FEA across 7 load cases targeting a safety factor of 3 and fatigue lifespan of 1000000 cycles, and iterated upon design with cutouts and fillets
-- Developed best-practices for fatigue modelling, including the use of Goodman mean stress correction theory and fatigue strength factors
-- Conducted FEA on existing upright and clevises to show that they could be retained, saving over \$3000 in manufacturing expenses
-- Resolved unrealistically high stress concentrations in LCA simulations by eliminating oversized fillets on bolt hole edges
 :::
 
 :::
@@ -155,10 +152,15 @@ Blue Sky Solar Racing Design Team
 
 ::: {}
 ![](bssr_suspension/images/04_uca_fea.png)
+
+- Developed best-practices for fatigue modelling, including the use of Goodman mean stress correction theory and fatigue strength factors
+- Conducted FEA on existing upright and clevises to show that they could be retained, saving over \$3000 in manufacturing expenses
 :::
 
 ::: {}
 ![](bssr_suspension/images/05_lca_fea.png)
+
+- Resolved unrealistically high stress concentrations in LCA simulations by eliminating oversized fillets on bolt hole edges
 :::
 
 :::
